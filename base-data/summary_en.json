@@ -1,0 +1,434 @@
+[
+  {
+    "cityKR": "서울",
+    "cityEN": "Seoul",
+    "Summary1": "In this sample city report, Seoul holds overall rank 1 for 2025.",
+    "Summary2": "Seoul is one of the world's major cities and a subject of this sample report.",
+    "Summary3": "It rose 1 place(s) from 2 the previous year.",
+    "Summary4": "Seoul ranks 1st overall; the city just below it is Tokyo.",
+    "Summary5": "Overall, Seoul sits in the top tier among the 48 evaluated cities."
+  },
+  {
+    "cityKR": "도쿄",
+    "cityEN": "Tokyo",
+    "Summary1": "In this sample city report, Tokyo holds overall rank 2 for 2025.",
+    "Summary2": "Tokyo is one of the world's major cities and a subject of this sample report.",
+    "Summary3": "It fell 1 place(s) from 1 the previous year.",
+    "Summary4": "Its rank neighbours are Seoul just above and London just below.",
+    "Summary5": "Overall, Tokyo sits in the top tier among the 48 evaluated cities."
+  },
+  {
+    "cityKR": "런던",
+    "cityEN": "London",
+    "Summary1": "In this sample city report, London holds overall rank 3 for 2025.",
+    "Summary2": "London is one of the world's major cities and a subject of this sample report.",
+    "Summary3": "It rose 1 place(s) from 4 the previous year.",
+    "Summary4": "Its rank neighbours are Tokyo just above and New York just below.",
+    "Summary5": "Overall, London sits in the top tier among the 48 evaluated cities."
+  },
+  {
+    "cityKR": "뉴욕",
+    "cityEN": "New York",
+    "Summary1": "In this sample city report, New York holds overall rank 4 for 2025.",
+    "Summary2": "New York is one of the world's major cities and a subject of this sample report.",
+    "Summary3": "It fell 1 place(s) from 3 the previous year.",
+    "Summary4": "Its rank neighbours are London just above and Paris just below.",
+    "Summary5": "Overall, New York sits in the top tier among the 48 evaluated cities."
+  },
+  {
+    "cityKR": "파리",
+    "cityEN": "Paris",
+    "Summary1": "In this sample city report, Paris holds overall rank 5 for 2025.",
+    "Summary2": "Paris is one of the world's major cities and a subject of this sample report.",
+    "Summary3": "It rose 1 place(s) from 6 the previous year.",
+    "Summary4": "Its rank neighbours are New York just above and Singapore just below.",
+    "Summary5": "Overall, Paris sits in the top tier among the 48 evaluated cities."
+  },
+  {
+    "cityKR": "싱가포르",
+    "cityEN": "Singapore",
+    "Summary1": "In this sample city report, Singapore holds overall rank 6 for 2025.",
+    "Summary2": "Singapore is one of the world's major cities and a subject of this sample report.",
+    "Summary3": "It fell 1 place(s) from 5 the previous year.",
+    "Summary4": "Its rank neighbours are Paris just above and Osaka just below.",
+    "Summary5": "Overall, Singapore sits in the top tier among the 48 evaluated cities."
+  },
+  {
+    "cityKR": "오사카",
+    "cityEN": "Osaka",
+    "Summary1": "In this sample city report, Osaka holds overall rank 7 for 2025.",
+    "Summary2": "Osaka is one of the world's major cities and a subject of this sample report.",
+    "Summary3": "It rose 1 place(s) from 8 the previous year.",
+    "Summary4": "Its rank neighbours are Singapore just above and Fukuoka just below.",
+    "Summary5": "Overall, Osaka sits in the top tier among the 48 evaluated cities."
+  },
+  {
+    "cityKR": "후쿠오카",
+    "cityEN": "Fukuoka",
+    "Summary1": "In this sample city report, Fukuoka holds overall rank 8 for 2025.",
+    "Summary2": "Fukuoka is one of the world's major cities and a subject of this sample report.",
+    "Summary3": "It fell 1 place(s) from 7 the previous year.",
+    "Summary4": "Its rank neighbours are Osaka just above and Sydney just below.",
+    "Summary5": "Overall, Fukuoka sits in the top tier among the 48 evaluated cities."
+  },
+  {
+    "cityKR": "시드니",
+    "cityEN": "Sydney",
+    "Summary1": "In this sample city report, Sydney holds overall rank 9 for 2025.",
+    "Summary2": "Sydney is one of the world's major cities and a subject of this sample report.",
+    "Summary3": "It rose 1 place(s) from 10 the previous year.",
+    "Summary4": "Its rank neighbours are Fukuoka just above and Vancouver just below.",
+    "Summary5": "Overall, Sydney sits in the top tier among the 48 evaluated cities."
+  },
+  {
+    "cityKR": "밴쿠버",
+    "cityEN": "Vancouver",
+    "Summary1": "In this sample city report, Vancouver holds overall rank 10 for 2025.",
+    "Summary2": "Vancouver is one of the world's major cities and a subject of this sample report.",
+    "Summary3": "It fell 1 place(s) from 9 the previous year.",
+    "Summary4": "Its rank neighbours are Sydney just above and Amsterdam just below.",
+    "Summary5": "Overall, Vancouver sits in the top tier among the 48 evaluated cities."
+  },
+  {
+    "cityKR": "암스테르담",
+    "cityEN": "Amsterdam",
+    "Summary1": "In this sample city report, Amsterdam holds overall rank 11 for 2025.",
+    "Summary2": "Amsterdam is one of the world's major cities and a subject of this sample report.",
+    "Summary3": "It rose 1 place(s) from 12 the previous year.",
+    "Summary4": "Its rank neighbours are Vancouver just above and Copenhagen just below.",
+    "Summary5": "Overall, Amsterdam sits in the top tier among the 48 evaluated cities."
+  },
+  {
+    "cityKR": "코펜하겐",
+    "cityEN": "Copenhagen",
+    "Summary1": "In this sample city report, Copenhagen holds overall rank 12 for 2025.",
+    "Summary2": "Copenhagen is one of the world's major cities and a subject of this sample report.",
+    "Summary3": "It fell 1 place(s) from 11 the previous year.",
+    "Summary4": "Its rank neighbours are Amsterdam just above and Barcelona just below.",
+    "Summary5": "Overall, Copenhagen sits in the top tier among the 48 evaluated cities."
+  },
+  {
+    "cityKR": "바르셀로나",
+    "cityEN": "Barcelona",
+    "Summary1": "In this sample city report, Barcelona holds overall rank 13 for 2025.",
+    "Summary2": "Barcelona is one of the world's major cities and a subject of this sample report.",
+    "Summary3": "It rose 1 place(s) from 14 the previous year.",
+    "Summary4": "Its rank neighbours are Copenhagen just above and Vienna just below.",
+    "Summary5": "Overall, Barcelona sits in the upper tier among the 48 evaluated cities."
+  },
+  {
+    "cityKR": "빈",
+    "cityEN": "Vienna",
+    "Summary1": "In this sample city report, Vienna holds overall rank 14 for 2025.",
+    "Summary2": "Vienna is one of the world's major cities and a subject of this sample report.",
+    "Summary3": "It fell 1 place(s) from 13 the previous year.",
+    "Summary4": "Its rank neighbours are Barcelona just above and Berlin just below.",
+    "Summary5": "Overall, Vienna sits in the upper tier among the 48 evaluated cities."
+  },
+  {
+    "cityKR": "베를린",
+    "cityEN": "Berlin",
+    "Summary1": "In this sample city report, Berlin holds overall rank 15 for 2025.",
+    "Summary2": "Berlin is one of the world's major cities and a subject of this sample report.",
+    "Summary3": "It rose 1 place(s) from 16 the previous year.",
+    "Summary4": "Its rank neighbours are Vienna just above and Melbourne just below.",
+    "Summary5": "Overall, Berlin sits in the upper tier among the 48 evaluated cities."
+  },
+  {
+    "cityKR": "멜버른",
+    "cityEN": "Melbourne",
+    "Summary1": "In this sample city report, Melbourne holds overall rank 16 for 2025.",
+    "Summary2": "Melbourne is one of the world's major cities and a subject of this sample report.",
+    "Summary3": "It fell 1 place(s) from 15 the previous year.",
+    "Summary4": "Its rank neighbours are Berlin just above and Taipei just below.",
+    "Summary5": "Overall, Melbourne sits in the upper tier among the 48 evaluated cities."
+  },
+  {
+    "cityKR": "타이베이",
+    "cityEN": "Taipei",
+    "Summary1": "In this sample city report, Taipei holds overall rank 17 for 2025.",
+    "Summary2": "Taipei is one of the world's major cities and a subject of this sample report.",
+    "Summary3": "It rose 1 place(s) from 18 the previous year.",
+    "Summary4": "Its rank neighbours are Melbourne just above and Hong Kong just below.",
+    "Summary5": "Overall, Taipei sits in the upper tier among the 48 evaluated cities."
+  },
+  {
+    "cityKR": "홍콩",
+    "cityEN": "Hong Kong",
+    "Summary1": "In this sample city report, Hong Kong holds overall rank 18 for 2025.",
+    "Summary2": "Hong Kong is one of the world's major cities and a subject of this sample report.",
+    "Summary3": "It fell 1 place(s) from 17 the previous year.",
+    "Summary4": "Its rank neighbours are Taipei just above and Zurich just below.",
+    "Summary5": "Overall, Hong Kong sits in the upper tier among the 48 evaluated cities."
+  },
+  {
+    "cityKR": "취리히",
+    "cityEN": "Zurich",
+    "Summary1": "In this sample city report, Zurich holds overall rank 19 for 2025.",
+    "Summary2": "Zurich is one of the world's major cities and a subject of this sample report.",
+    "Summary3": "It rose 1 place(s) from 20 the previous year.",
+    "Summary4": "Its rank neighbours are Hong Kong just above and Stockholm just below.",
+    "Summary5": "Overall, Zurich sits in the upper tier among the 48 evaluated cities."
+  },
+  {
+    "cityKR": "스톡홀름",
+    "cityEN": "Stockholm",
+    "Summary1": "In this sample city report, Stockholm holds overall rank 20 for 2025.",
+    "Summary2": "Stockholm is one of the world's major cities and a subject of this sample report.",
+    "Summary3": "It fell 1 place(s) from 19 the previous year.",
+    "Summary4": "Its rank neighbours are Zurich just above and Helsinki just below.",
+    "Summary5": "Overall, Stockholm sits in the upper tier among the 48 evaluated cities."
+  },
+  {
+    "cityKR": "헬싱키",
+    "cityEN": "Helsinki",
+    "Summary1": "In this sample city report, Helsinki holds overall rank 21 for 2025.",
+    "Summary2": "Helsinki is one of the world's major cities and a subject of this sample report.",
+    "Summary3": "It rose 1 place(s) from 22 the previous year.",
+    "Summary4": "Its rank neighbours are Stockholm just above and Dublin just below.",
+    "Summary5": "Overall, Helsinki sits in the upper tier among the 48 evaluated cities."
+  },
+  {
+    "cityKR": "더블린",
+    "cityEN": "Dublin",
+    "Summary1": "In this sample city report, Dublin holds overall rank 22 for 2025.",
+    "Summary2": "Dublin is one of the world's major cities and a subject of this sample report.",
+    "Summary3": "It fell 1 place(s) from 21 the previous year.",
+    "Summary4": "Its rank neighbours are Helsinki just above and Toronto just below.",
+    "Summary5": "Overall, Dublin sits in the upper tier among the 48 evaluated cities."
+  },
+  {
+    "cityKR": "토론토",
+    "cityEN": "Toronto",
+    "Summary1": "In this sample city report, Toronto holds overall rank 23 for 2025.",
+    "Summary2": "Toronto is one of the world's major cities and a subject of this sample report.",
+    "Summary3": "It rose 1 place(s) from 24 the previous year.",
+    "Summary4": "Its rank neighbours are Dublin just above and San Francisco just below.",
+    "Summary5": "Overall, Toronto sits in the upper tier among the 48 evaluated cities."
+  },
+  {
+    "cityKR": "샌프란시스코",
+    "cityEN": "San Francisco",
+    "Summary1": "In this sample city report, San Francisco holds overall rank 24 for 2025.",
+    "Summary2": "San Francisco is one of the world's major cities and a subject of this sample report.",
+    "Summary3": "It fell 1 place(s) from 23 the previous year.",
+    "Summary4": "Its rank neighbours are Toronto just above and Boston just below.",
+    "Summary5": "Overall, San Francisco sits in the upper tier among the 48 evaluated cities."
+  },
+  {
+    "cityKR": "보스턴",
+    "cityEN": "Boston",
+    "Summary1": "In this sample city report, Boston holds overall rank 25 for 2025.",
+    "Summary2": "Boston is one of the world's major cities and a subject of this sample report.",
+    "Summary3": "It rose 1 place(s) from 26 the previous year.",
+    "Summary4": "Its rank neighbours are San Francisco just above and Chicago just below.",
+    "Summary5": "Overall, Boston sits in the mid tier among the 48 evaluated cities."
+  },
+  {
+    "cityKR": "시카고",
+    "cityEN": "Chicago",
+    "Summary1": "In this sample city report, Chicago holds overall rank 26 for 2025.",
+    "Summary2": "Chicago is one of the world's major cities and a subject of this sample report.",
+    "Summary3": "It fell 1 place(s) from 25 the previous year.",
+    "Summary4": "Its rank neighbours are Boston just above and Los Angeles just below.",
+    "Summary5": "Overall, Chicago sits in the mid tier among the 48 evaluated cities."
+  },
+  {
+    "cityKR": "로스앤젤레스",
+    "cityEN": "Los Angeles",
+    "Summary1": "In this sample city report, Los Angeles holds overall rank 27 for 2025.",
+    "Summary2": "Los Angeles is one of the world's major cities and a subject of this sample report.",
+    "Summary3": "It rose 1 place(s) from 28 the previous year.",
+    "Summary4": "Its rank neighbours are Chicago just above and Shanghai just below.",
+    "Summary5": "Overall, Los Angeles sits in the mid tier among the 48 evaluated cities."
+  },
+  {
+    "cityKR": "상하이",
+    "cityEN": "Shanghai",
+    "Summary1": "In this sample city report, Shanghai holds overall rank 28 for 2025.",
+    "Summary2": "Shanghai is one of the world's major cities and a subject of this sample report.",
+    "Summary3": "It fell 1 place(s) from 27 the previous year.",
+    "Summary4": "Its rank neighbours are Los Angeles just above and Beijing just below.",
+    "Summary5": "Overall, Shanghai sits in the mid tier among the 48 evaluated cities."
+  },
+  {
+    "cityKR": "베이징",
+    "cityEN": "Beijing",
+    "Summary1": "In this sample city report, Beijing holds overall rank 29 for 2025.",
+    "Summary2": "Beijing is one of the world's major cities and a subject of this sample report.",
+    "Summary3": "It rose 1 place(s) from 30 the previous year.",
+    "Summary4": "Its rank neighbours are Shanghai just above and Madrid just below.",
+    "Summary5": "Overall, Beijing sits in the mid tier among the 48 evaluated cities."
+  },
+  {
+    "cityKR": "마드리드",
+    "cityEN": "Madrid",
+    "Summary1": "In this sample city report, Madrid holds overall rank 30 for 2025.",
+    "Summary2": "Madrid is one of the world's major cities and a subject of this sample report.",
+    "Summary3": "It fell 1 place(s) from 29 the previous year.",
+    "Summary4": "Its rank neighbours are Beijing just above and Milan just below.",
+    "Summary5": "Overall, Madrid sits in the mid tier among the 48 evaluated cities."
+  },
+  {
+    "cityKR": "밀라노",
+    "cityEN": "Milan",
+    "Summary1": "In this sample city report, Milan holds overall rank 31 for 2025.",
+    "Summary2": "Milan is one of the world's major cities and a subject of this sample report.",
+    "Summary3": "It rose 1 place(s) from 32 the previous year.",
+    "Summary4": "Its rank neighbours are Madrid just above and Brussels just below.",
+    "Summary5": "Overall, Milan sits in the mid tier among the 48 evaluated cities."
+  },
+  {
+    "cityKR": "브뤼셀",
+    "cityEN": "Brussels",
+    "Summary1": "In this sample city report, Brussels holds overall rank 32 for 2025.",
+    "Summary2": "Brussels is one of the world's major cities and a subject of this sample report.",
+    "Summary3": "It fell 1 place(s) from 31 the previous year.",
+    "Summary4": "Its rank neighbours are Milan just above and Geneva just below.",
+    "Summary5": "Overall, Brussels sits in the mid tier among the 48 evaluated cities."
+  },
+  {
+    "cityKR": "제네바",
+    "cityEN": "Geneva",
+    "Summary1": "In this sample city report, Geneva holds overall rank 33 for 2025.",
+    "Summary2": "Geneva is one of the world's major cities and a subject of this sample report.",
+    "Summary3": "It rose 1 place(s) from 34 the previous year.",
+    "Summary4": "Its rank neighbours are Brussels just above and Frankfurt just below.",
+    "Summary5": "Overall, Geneva sits in the mid tier among the 48 evaluated cities."
+  },
+  {
+    "cityKR": "프랑크푸르트",
+    "cityEN": "Frankfurt",
+    "Summary1": "In this sample city report, Frankfurt holds overall rank 34 for 2025.",
+    "Summary2": "Frankfurt is one of the world's major cities and a subject of this sample report.",
+    "Summary3": "It fell 1 place(s) from 33 the previous year.",
+    "Summary4": "Its rank neighbours are Geneva just above and Dubai just below.",
+    "Summary5": "Overall, Frankfurt sits in the mid tier among the 48 evaluated cities."
+  },
+  {
+    "cityKR": "두바이",
+    "cityEN": "Dubai",
+    "Summary1": "In this sample city report, Dubai holds overall rank 35 for 2025.",
+    "Summary2": "Dubai is one of the world's major cities and a subject of this sample report.",
+    "Summary3": "It rose 1 place(s) from 36 the previous year.",
+    "Summary4": "Its rank neighbours are Frankfurt just above and Bangkok just below.",
+    "Summary5": "Overall, Dubai sits in the mid tier among the 48 evaluated cities."
+  },
+  {
+    "cityKR": "방콕",
+    "cityEN": "Bangkok",
+    "Summary1": "In this sample city report, Bangkok holds overall rank 36 for 2025.",
+    "Summary2": "Bangkok is one of the world's major cities and a subject of this sample report.",
+    "Summary3": "It fell 1 place(s) from 35 the previous year.",
+    "Summary4": "Its rank neighbours are Dubai just above and Kuala Lumpur just below.",
+    "Summary5": "Overall, Bangkok sits in the mid tier among the 48 evaluated cities."
+  },
+  {
+    "cityKR": "쿠알라룸푸르",
+    "cityEN": "Kuala Lumpur",
+    "Summary1": "In this sample city report, Kuala Lumpur holds overall rank 37 for 2025.",
+    "Summary2": "Kuala Lumpur is one of the world's major cities and a subject of this sample report.",
+    "Summary3": "It rose 1 place(s) from 38 the previous year.",
+    "Summary4": "Its rank neighbours are Bangkok just above and Washington DC just below.",
+    "Summary5": "Overall, Kuala Lumpur sits in the lower-mid tier among the 48 evaluated cities."
+  },
+  {
+    "cityKR": "워싱턴 D.C.",
+    "cityEN": "Washington DC",
+    "Summary1": "In this sample city report, Washington DC holds overall rank 38 for 2025.",
+    "Summary2": "Washington DC is one of the world's major cities and a subject of this sample report.",
+    "Summary3": "It fell 1 place(s) from 37 the previous year.",
+    "Summary4": "Its rank neighbours are Kuala Lumpur just above and Istanbul just below.",
+    "Summary5": "Overall, Washington DC sits in the lower-mid tier among the 48 evaluated cities."
+  },
+  {
+    "cityKR": "이스탄불",
+    "cityEN": "Istanbul",
+    "Summary1": "In this sample city report, Istanbul holds overall rank 39 for 2025.",
+    "Summary2": "Istanbul is one of the world's major cities and a subject of this sample report.",
+    "Summary3": "It rose 1 place(s) from 40 the previous year.",
+    "Summary4": "Its rank neighbours are Washington DC just above and Tel Aviv just below.",
+    "Summary5": "Overall, Istanbul sits in the lower-mid tier among the 48 evaluated cities."
+  },
+  {
+    "cityKR": "텔아비브",
+    "cityEN": "Tel Aviv",
+    "Summary1": "In this sample city report, Tel Aviv holds overall rank 40 for 2025.",
+    "Summary2": "Tel Aviv is one of the world's major cities and a subject of this sample report.",
+    "Summary3": "It fell 1 place(s) from 39 the previous year.",
+    "Summary4": "Its rank neighbours are Istanbul just above and Moscow just below.",
+    "Summary5": "Overall, Tel Aviv sits in the lower-mid tier among the 48 evaluated cities."
+  },
+  {
+    "cityKR": "모스크바",
+    "cityEN": "Moscow",
+    "Summary1": "In this sample city report, Moscow holds overall rank 41 for 2025.",
+    "Summary2": "Moscow is one of the world's major cities and a subject of this sample report.",
+    "Summary3": "It rose 1 place(s) from 42 the previous year.",
+    "Summary4": "Its rank neighbours are Tel Aviv just above and Sao Paulo just below.",
+    "Summary5": "Overall, Moscow sits in the lower-mid tier among the 48 evaluated cities."
+  },
+  {
+    "cityKR": "상파울루",
+    "cityEN": "Sao Paulo",
+    "Summary1": "In this sample city report, Sao Paulo holds overall rank 42 for 2025.",
+    "Summary2": "Sao Paulo is one of the world's major cities and a subject of this sample report.",
+    "Summary3": "It fell 1 place(s) from 41 the previous year.",
+    "Summary4": "Its rank neighbours are Moscow just above and Buenos Aires just below.",
+    "Summary5": "Overall, Sao Paulo sits in the lower-mid tier among the 48 evaluated cities."
+  },
+  {
+    "cityKR": "부에노스아이레스",
+    "cityEN": "Buenos Aires",
+    "Summary1": "In this sample city report, Buenos Aires holds overall rank 43 for 2025.",
+    "Summary2": "Buenos Aires is one of the world's major cities and a subject of this sample report.",
+    "Summary3": "It rose 1 place(s) from 44 the previous year.",
+    "Summary4": "Its rank neighbours are Sao Paulo just above and Mexico City just below.",
+    "Summary5": "Overall, Buenos Aires sits in the lower-mid tier among the 48 evaluated cities."
+  },
+  {
+    "cityKR": "멕시코시티",
+    "cityEN": "Mexico City",
+    "Summary1": "In this sample city report, Mexico City holds overall rank 44 for 2025.",
+    "Summary2": "Mexico City is one of the world's major cities and a subject of this sample report.",
+    "Summary3": "It fell 1 place(s) from 43 the previous year.",
+    "Summary4": "Its rank neighbours are Buenos Aires just above and Jakarta just below.",
+    "Summary5": "Overall, Mexico City sits in the lower-mid tier among the 48 evaluated cities."
+  },
+  {
+    "cityKR": "자카르타",
+    "cityEN": "Jakarta",
+    "Summary1": "In this sample city report, Jakarta holds overall rank 45 for 2025.",
+    "Summary2": "Jakarta is one of the world's major cities and a subject of this sample report.",
+    "Summary3": "It rose 1 place(s) from 46 the previous year.",
+    "Summary4": "Its rank neighbours are Mexico City just above and Mumbai just below.",
+    "Summary5": "Overall, Jakarta sits in the lower-mid tier among the 48 evaluated cities."
+  },
+  {
+    "cityKR": "뭄바이",
+    "cityEN": "Mumbai",
+    "Summary1": "In this sample city report, Mumbai holds overall rank 46 for 2025.",
+    "Summary2": "Mumbai is one of the world's major cities and a subject of this sample report.",
+    "Summary3": "It fell 1 place(s) from 45 the previous year.",
+    "Summary4": "Its rank neighbours are Jakarta just above and Cairo just below.",
+    "Summary5": "Overall, Mumbai sits in the lower-mid tier among the 48 evaluated cities."
+  },
+  {
+    "cityKR": "카이로",
+    "cityEN": "Cairo",
+    "Summary1": "In this sample city report, Cairo holds overall rank 47 for 2025.",
+    "Summary2": "Cairo is one of the world's major cities and a subject of this sample report.",
+    "Summary3": "It rose 1 place(s) from 48 the previous year.",
+    "Summary4": "Its rank neighbours are Mumbai just above and Johannesburg just below.",
+    "Summary5": "Overall, Cairo sits in the lower-mid tier among the 48 evaluated cities."
+  },
+  {
+    "cityKR": "요하네스버그",
+    "cityEN": "Johannesburg",
+    "Summary1": "In this sample city report, Johannesburg holds overall rank 48 for 2025.",
+    "Summary2": "Johannesburg is one of the world's major cities and a subject of this sample report.",
+    "Summary3": "It fell 1 place(s) from 47 the previous year.",
+    "Summary4": "Johannesburg holds the lowest rank; the city just above it is Cairo.",
+    "Summary5": "Overall, Johannesburg sits in the lower-mid tier among the 48 evaluated cities."
+  }
+]

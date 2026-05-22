@@ -1,0 +1,9 @@
+ai-server/.venv/
+ai-server/.env
+__pycache__/
+.pytest_cache/
+*.pyc
+.DS_Store
+
+base-data-private/
+docs/superpowers
